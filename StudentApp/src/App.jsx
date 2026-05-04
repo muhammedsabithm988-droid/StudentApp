@@ -132,7 +132,7 @@ function App() {
     <input type="checkbox" class="form-check-input" id="exampleCheck1"/>
     <label class="form-check-label" for="exampleCheck1">Check me out</label>
   </div>
-  {updateMode ? (<button type="button" className="btn btn-warning" onClick={updateStudent}>Update student</button>):
+  {updateMode ? (<button type="button" className="btn btn-warning" onClick={updateStudent}>Edit student</button>):
   (<button type="button" class="btn btn-primary" onClick={addStudent}>Add student</button>)}
 
 </form>
